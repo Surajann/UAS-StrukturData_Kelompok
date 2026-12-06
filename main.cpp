@@ -1,5 +1,6 @@
 #include "nusantara_data.h"
-#include "sorting_paket.h"           
+#include "sorting_paket.h"
+#include "booking_riwayat.h"
 
 int main() {
     vector<PaketWisata> dataPaket = getDataPaket();
@@ -24,11 +25,11 @@ int main() {
             case 1: menuSortingPaket(dataPaket); break;
             // case 2: ... (Anggota 2)
             // case 3: ... (Anggota 2)
-            // case 4: ... (Anggota 3)
+            case 4: menuBookingDanRiwayat(dataPaket); break;
             // case 5: ... (Anggota 4)
             // case 6: ... (Anggota 5)
             // case 7: ... (Anggota 5)
-            case 2: case 3: case 4: case 5: case 6: case 7:
+            case 2: case 3: case 5: case 6: case 7:
                 cout << "Fitur ini belum diintegrasikan.\n"; break;
             case 0: cout << "Terima kasih!\n"; break;
             default: cout << "Pilihan tidak valid!\n";
