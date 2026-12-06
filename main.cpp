@@ -1,5 +1,7 @@
 #include "nusantara_data.h"
 #include "sorting_paket.h"
+#include "hash_paket.h"
+#include "searching_paket.h"
 #include "booking_riwayat.h"
 #include "traversal_wisata.h"
 
@@ -24,13 +26,13 @@ int main() {
 
         switch (pilih) {
             case 1: menuSortingPaket(dataPaket); break;
-            // case 2: ... (Anggota 2)
-            // case 3: ... (Anggota 2)
+            case 2: menuHashPaket(dataPaket); break;
+            case 3: menuSearchingPaket(dataPaket); break;
             case 4: menuBookingDanRiwayat(dataPaket); break;
             case 5: menuTraversalWisata(dataPaket); break;
             // case 6: ... (Anggota 5)
             // case 7: ... (Anggota 5)
-            case 2: case 3: case 6: case 7:
+            case 6: case 7:
                 cout << "Fitur ini belum diintegrasikan.\n"; break;
             case 0: cout << "Terima kasih!\n"; break;
             default: cout << "Pilihan tidak valid!\n";
