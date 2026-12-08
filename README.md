@@ -8,6 +8,7 @@ Nama anggota dan NIM:
 5. Bimo Arya Prayugo	251401145 
 
 Deskripsi Program: 
+
 Nusantara Tour & Travel - Sistem Pariwisata & Travel
 Aplikasi berbasis terminal yang dikembangkan untuk memenuhi tugas UAS Praktikum Struktur Data (Semester Ganjil T.A. 2026/2027). Aplikasi ini membantu pengelolaan layanan agen perjalanan wisata mulai dari manajemen katalog paket wisata, pemesanan tiket (itinerary), hingga optimasi rute transportasi dan jalur shuttle bus antardestinasi.
 
