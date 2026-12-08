@@ -21,4 +21,4 @@ Fitur Utama:
 6. Kalkulasi rute terpendek dan tarif transportasi Rp 3.500/km (Shortest Path)
 7. Perencanaan rute shuttle bus efisien ke seluruh destinasi (Minimum Spanning Tree)
 
-Link Youtube:
+Link Youtube:https://youtu.be/XqB1klt1aO8?si=2YfdeDtRj31ERVcj
