@@ -4,6 +4,7 @@
 #include "searching_paket.h"
 #include "booking_riwayat.h"
 #include "traversal_wisata.h"
+#include "rute_shuttle.h"
 
 int main() {
     vector<PaketWisata> dataPaket = getDataPaket();
@@ -30,10 +31,8 @@ int main() {
             case 3: menuSearchingPaket(dataPaket); break;
             case 4: menuBookingDanRiwayat(dataPaket); break;
             case 5: menuTraversalWisata(dataPaket); break;
-            // case 6: ... (Anggota 5)
-            // case 7: ... (Anggota 5)
-            case 6: case 7:
-                cout << "Fitur ini belum diintegrasikan.\n"; break;
+            case 6: menuRuteDanBiaya(dataPaket); break;
+            case 7: menuJalurShuttleMST(dataPaket); break;
             case 0: cout << "Terima kasih!\n"; break;
             default: cout << "Pilihan tidak valid!\n";
         }
